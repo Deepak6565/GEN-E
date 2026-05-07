@@ -1,0 +1,12 @@
+/GEN-E_venv
+.env
+/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+/.vscode/
+/.venv/
+/.venv_new/
+/.venv_fixed/
+/venv/
+/documents/
